@@ -27,8 +27,7 @@ export default defineConfig({
         patterns           : resolve(__dirname, 'src/patterns/index.html'),
         sphere             : resolve(__dirname, 'src/sphere/index.html'),
         triGrid            : resolve(__dirname, 'src/tri-grid/index.html'),
-        taurus             : resolve(__dirname, 'src/taurus/index.html'),
-        taurusEmbed        : resolve(__dirname, 'src/taurus-embed/index.html'),
+        distanceTravelled  : resolve(__dirname, 'src/distance-travelled/index.html'),
       }
     }
   },
