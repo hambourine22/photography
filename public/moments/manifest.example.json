@@ -1,0 +1,9 @@
+{
+  "title": "1000 Distance Travelled",
+  "moments": [
+    { "id": "m01", "src": "photos/m01.jpg", "km": 0,    "place": "Departure", "caption": "First light", "takenAt": "2026-06-01T05:40:00Z" },
+    { "id": "m02", "src": "photos/m02.jpg", "km": 140,  "place": "Coast road", "caption": "" },
+    { "id": "m03", "src": "photos/m03.jpg", "km": 412,  "place": "Glen Coe", "caption": "Last light on the ridge" },
+    { "id": "m04", "src": "photos/m04.jpg", "km": 1000, "place": "Arrival", "caption": "" }
+  ]
+}
